@@ -23,7 +23,8 @@ int main(){
 
 
     if(n1 != n2){
-        return false;
+        printf("false");
+        return 0;
     }
 
     size_t len = (size_t)n1;
@@ -44,4 +45,6 @@ int main(){
             return 0;
         }
     }
+    printf("true");
+    return 0;
 }
